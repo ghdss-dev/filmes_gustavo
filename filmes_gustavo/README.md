@@ -100,7 +100,7 @@ Catálogo de filmes disponíveis
 
 Tela de aluguel (MoviesRental) com capa responsiva, sinopse rolável e botões fixos
 
-🔮 Roadmap
+## 🔮 Roadmap
 Integração com API externa de filmes (TMDb, IMDb).
 
 Autenticação com Firebase.
