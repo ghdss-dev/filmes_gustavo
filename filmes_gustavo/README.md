@@ -28,46 +28,46 @@ O projeto demonstra boas práticas de layout, gerenciamento de estado com `Provi
 ---
 
 ## 📂 Estrutura do projeto
-
-lib/
-├── main.dart                  # Ponto de entrada da aplicação
-├── src/
-│   ├── external/              # Camada de acesso a dados externos
-│   │   ├── adapters/          # Conversão entre modelos locais e externos
-│   │   │   ├── movie_adapter.dart
-│   │   │   ├── rental_adapter.dart
-│   │   │   └── user_adapter.dart
-│   │   └── datasource/        # Fontes de dados (SQLite, APIs, etc.)
-│   │       ├── movie_data.dart
-│   │       ├── rental_datasource.dart
-│   │       └── user_datasource.dart
-│   │   └── local_storage_service.dart
-│   │
-│   ├── presenter/             # Camada de apresentação (UI + lógica de interface)
-│   │   ├── config/            # Configurações e utilitários visuais
-│   │   │   ├── common_widgets/
-│   │   │   │   ├── custom_text_field.dart
-│   │   │   │   └── custom_colors.dart
-│   │   ├── pages/             # Telas da aplicação
-│   │   │   ├── available_movies.dart
-│   │   │   ├── forgot_password_screen.dart
-│   │   │   ├── login_movies.dart
-│   │   │   ├── movie_management_screen.dart
-│   │   │   ├── movies_rental.dart
-│   │   │   └── user_management_screen.dart
-│   │   └── stores/            # Gerenciamento de estado com Provider
-│   │       ├── movie_store.dart
-│   │       ├── rental_store.dart
-│   │       └── user_store.dart
-│   │
-│   ├── proto/                 # Definições protobuf
-│   │   ├── packages.proto
-│   │   ├── packages.pb.dart
-│   │   ├── packages.pbenum.dart
-│   │   └── packages.pbjson.dart
-│   │
-│   └── domain/ (opcional)     # Regras de negócio e modelos internos
-
+```bash
+    lib/
+    ├── main.dart                  # Ponto de entrada da aplicação
+    ├── src/
+    │   ├── external/              # Camada de acesso a dados externos
+    │   │   ├── adapters/          # Conversão entre modelos locais e externos
+    │   │   │   ├── movie_adapter.dart
+    │   │   │   ├── rental_adapter.dart
+    │   │   │   └── user_adapter.dart
+    │   │   └── datasource/        # Fontes de dados (SQLite, APIs, etc.)
+    │   │       ├── movie_data.dart
+    │   │       ├── rental_datasource.dart
+    │   │       └── user_datasource.dart
+    │   │   └── local_storage_service.dart
+    │   │
+    │   ├── presenter/             # Camada de apresentação (UI + lógica de interface)
+    │   │   ├── config/            # Configurações e utilitários visuais
+    │   │   │   ├── common_widgets/
+    │   │   │   │   ├── custom_text_field.dart
+    │   │   │   │   └── custom_colors.dart
+    │   │   ├── pages/             # Telas da aplicação
+    │   │   │   ├── available_movies.dart
+    │   │   │   ├── forgot_password_screen.dart
+    │   │   │   ├── login_movies.dart
+    │   │   │   ├── movie_management_screen.dart
+    │   │   │   ├── movies_rental.dart
+    │   │   │   └── user_management_screen.dart
+    │   │   └── stores/            # Gerenciamento de estado com Provider
+    │   │       ├── movie_store.dart
+    │   │       ├── rental_store.dart
+    │   │       └── user_store.dart
+    │   │
+    │   ├── proto/                 # Definições protobuf
+    │   │   ├── packages.proto
+    │   │   ├── packages.pb.dart
+    │   │   ├── packages.pbenum.dart
+    │   │   └── packages.pbjson.dart
+    │   │
+    │   └── domain/ (opcional)     # Regras de negócio e modelos internos
+```
 
 ---
 
