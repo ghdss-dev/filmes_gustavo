@@ -5,7 +5,7 @@ O projeto demonstra boas práticas de layout, gerenciamento de estado com `Provi
 
 ---
 
-## 🚀 Funcionalidades
+## 🚀 Funcionalidades -
 
 - Exibição de catálogo de filmes com **capa, título, sinopse, ano e diretor**.
 - Tela de **aluguel de filmes** (`MoviesRental`) com:
